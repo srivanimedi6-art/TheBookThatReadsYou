@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Book That Reads You</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="title">📖</div>
+
+        <h2 id="storyText">...</h2>
+
+        <div id="options" style="display:none; margin-top:40px;">
+
+            <button class="choice" onclick="chooseStory('peace')">
+                🌲 I want peace, even if it's quiet.
+            </button>
+
+            <br><br>
+
+            <button class="choice" onclick="chooseStory('adventure')">
+                🌊 Surprise me. I don't want to know what's next.
+            </button>
+
+            <br><br>
+
+            <button class="choice" onclick="chooseStory('mystery')">
+                🌌 I don't know what I need... maybe you do.
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/story.js') }}"></script>
+
+</body>
+
+</html>

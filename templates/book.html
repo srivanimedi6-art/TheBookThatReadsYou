@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>The Book That Reads You</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">
+
+        📖
+
+    </div>
+
+    <h2 id="bookText">
+
+        ...
+
+    </h2>
+
+    <div id="choices">
+
+    </div>
+
+</div>
+<script src="{{ url_for('static', filename='js/effects.js') }}"></script>
+<script src="{{ url_for('static', filename='js/book.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    background: radial-gradient(circle at top,#1b1f3b,#090909);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+    text-align:center;
+    padding:30px;
+}
+
+.title{
+    font-size:80px;
+    margin-bottom:30px;
+    animation:float 3s ease-in-out infinite;
+}
+
+#text,
+#bookText{
+    font-size:32px;
+    line-height:1.8;
+    min-height:180px;
+    transition:opacity .6s;
+}
+
+button,
+.choice{
+    width:90%;
+    max-width:520px;
+    margin:15px auto;
+    padding:18px;
+    font-size:20px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    background:#d4af37;
+    color:#111;
+    transition:all .3s ease;
+}
+
+button:hover,
+.choice:hover{
+    transform:scale(1.04);
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+.fadeText{
+    animation: fadeText 0.8s ease;
+}
+
+@keyframes fadeText{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
